@@ -976,147 +976,466 @@
 .cms-certificate-meta{font-size:.87rem;color:#a66b28;font-weight:600;}
 @media(max-width:767px){.cms-activity-grid,.cms-certifications-root{grid-template-columns:1fr;padding:18px 14px}.cms-course-period{margin:14px 12px;padding:16px}.cms-certificate-card img{height:190px}}
 
-/* ==========================================
-   IMPROVED CO-CURRICULAR PAGE DESIGN
-   ========================================== */
 
-/* 1. Leadership and Web Development cards */
+/* =====================================================
+   PREMIUM CO-CURRICULAR PAGE DESIGN
+   Typography, elegant cards and interactive hover
+   ===================================================== */
 
-#carousel_be25 .cms-leadership-root,
-#carousel_webdev .cms-showcase-root {
-    max-width: 1100px;
-    margin: 35px auto 55px;
-    gap: 22px;
+/* 1. Typography */
+
+#carousel_be25 .cms-activity-card,
+#carousel_webdev .cms-activity-card,
+#sec-1d5f .cms-activity-card {
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+.cms-activity-card h3 {
+    font-family: 'Titillium Web', sans-serif !important;
+    font-size: 1.35rem !important;
+    font-weight: 700;
+    letter-spacing: 0.35px;
+    line-height: 1.45 !important;
+}
+
+.cms-activity-card p {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-size: 1.02rem !important;
+    line-height: 1.8 !important;
+}
+
+
+/* 2. Leadership and Showcase cards */
+
+#carousel_be25 .cms-activity-root,
+#carousel_webdev .cms-activity-root {
+    max-width: 1160px;
+    margin: 38px auto 55px;
+}
+
+/* Actual generated grid classes */
+#carousel_be25 .cms-activity-grid,
+#carousel_webdev .cms-activity-grid {
+    max-width: 1160px;
+    gap: 25px;
 }
 
 #carousel_be25 .cms-activity-card,
 #carousel_webdev .cms-activity-card {
-    background: #f1f2f3;
-    border: 1px solid #d5d9dc;
-    border-top: 4px solid #d99b42;
-    border-radius: 8px;
-    padding: 25px;
-    color: #343a40;
-    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
-    transition: all 0.3s ease;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff 0%,
+        #edf2f7 100%
+    );
+
+    border: 1px solid #dce3eb;
+    border-top: 4px solid #d6a34d;
+    border-radius: 13px;
+
+    padding: 27px 28px;
+    color: #26364a;
+
+    box-shadow: 0 5px 18px rgba(15, 35, 55, 0.09);
+
+    transition:
+        transform 0.4s cubic-bezier(.2,.8,.2,1),
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+
+    animation: coCardReveal .7s ease both;
 }
+
+/* Gold animated top border */
+
+#carousel_be25 .cms-activity-card::before,
+#carousel_webdev .cms-activity-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #c58b35,
+        #f4d58d,
+        #d6a34d
+    );
+
+    transform: scaleX(0.25);
+    transform-origin: left;
+    transition: transform 0.45s ease;
+}
+
+/* Decorative background glow */
+
+#carousel_be25 .cms-activity-card::after,
+#carousel_webdev .cms-activity-card::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    top: -95px;
+    right: -90px;
+
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(214, 163, 77, 0.17),
+        transparent 70%
+    );
+
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+/* Hover animation */
 
 #carousel_be25 .cms-activity-card:hover,
 #carousel_webdev .cms-activity-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 9px 22px rgba(0,0,0,0.20);
-    border-top-color: #ec8700;
+    transform: translateY(-9px) scale(1.015);
+
+    border-color: #d5ad69;
+
+    box-shadow:
+        0 15px 35px rgba(20, 38, 60, 0.16),
+        0 0 15px rgba(214, 163, 77, 0.12);
 }
+
+#carousel_be25 .cms-activity-card:hover::before,
+#carousel_webdev .cms-activity-card:hover::before {
+    transform: scaleX(1);
+}
+
+#carousel_be25 .cms-activity-card:hover::after,
+#carousel_webdev .cms-activity-card:hover::after {
+    opacity: 1;
+}
+
+/* Titles and descriptions */
 
 #carousel_be25 .cms-activity-card h3,
 #carousel_webdev .cms-activity-card h3 {
-    color: #34495e;
-    font-size: 1.2rem;
-    font-weight: 700;
-    line-height: 1.5;
+    color: #183b59 !important;
+    margin: 12px 0 15px !important;
 }
 
 #carousel_be25 .cms-activity-card p,
 #carousel_webdev .cms-activity-card p {
-    color: #4b5563;
-    font-size: 0.96rem;
-    line-height: 1.75;
+    color: #455468 !important;
 }
+
+/* Date and category labels */
 
 #carousel_be25 .cms-activity-meta,
 #carousel_webdev .cms-activity-meta {
-    color: #98631f;
+    display: inline-block;
+
+    padding: 5px 11px;
+    border-radius: 30px;
+
+    background: #fff1d6;
+    border: 1px solid #efd39b;
+
+    color: #835315 !important;
     font-size: 0.88rem;
-    font-weight: 700;
-}
-
-#carousel_be25 .cms-card-links a,
-#carousel_webdev .cms-card-links a {
-    color: #176b87;
-    font-weight: 600;
-    text-decoration: none;
-    border-bottom: 1px solid #176b87;
-    transition: all 0.25s ease;
-}
-
-#carousel_be25 .cms-card-links a:hover,
-#carousel_webdev .cms-card-links a:hover {
-    color: #d97706;
-    border-bottom-color: #d97706;
-}
-
-
-/* 2. Achievements, Awards and Scholarship */
-
-#sec-1d5f .cms-achievements-root {
-    max-width: 1100px;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 22px;
-    margin: 35px auto 55px;
-}
-
-#sec-1d5f .cms-achievements-root .cms-activity-card {
-    background: linear-gradient(145deg, #40594d, #34483e);
-    border: 1px solid #647b6d;
-    border-left: 5px solid #e5b45b;
-    border-radius: 10px;
-    padding: 25px 27px;
-    color: #f5f5f0;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.18);
-    transition: all 0.3s ease;
-}
-
-#sec-1d5f .cms-achievements-root .cms-activity-card:hover {
-    transform: translateY(-5px);
-    border-left-color: #ffc76a;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
-}
-
-#sec-1d5f .cms-activity-meta {
-    color: #f4c777;
-    font-size: 0.9rem;
     font-weight: 700;
     letter-spacing: 0.4px;
 }
 
-#sec-1d5f .cms-achievements-root .cms-activity-card h3 {
-    color: #ffffff;
-    font-size: 1.25rem;
-    font-weight: 700;
-    line-height: 1.5;
-    margin: 10px 0 14px;
+
+/* 3. Attractive activity links */
+
+#carousel_be25 .cms-card-links,
+#carousel_webdev .cms-card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
 }
+
+#carousel_be25 .cms-card-links a,
+#carousel_webdev .cms-card-links a {
+    display: inline-block;
+
+    padding: 7px 15px;
+    border-radius: 7px;
+
+    background: #183b59;
+    border: 1px solid #183b59;
+
+    color: #ffffff !important;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    text-decoration: none !important;
+
+    transition: all 0.3s ease;
+}
+
+#carousel_be25 .cms-card-links a:hover,
+#carousel_webdev .cms-card-links a:hover {
+    background: #d6a34d;
+    border-color: #d6a34d;
+    color: #172b40 !important;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 13px rgba(180, 130, 50, 0.25);
+}
+
+
+/* 4. Achievements, Awards and Scholarships */
+
+#sec-1d5f .cms-achievements-root {
+    max-width: 1160px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin: 38px auto 60px;
+}
+
+#sec-1d5f .cms-achievements-root .cms-activity-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #183e36 0%,
+        #245b4b 55%,
+        #183b35 100%
+    );
+
+    border: 1px solid #557b68;
+    border-left: 5px solid #e5ba69;
+    border-radius: 14px;
+
+    padding: 30px;
+
+    box-shadow: 0 7px 22px rgba(0, 0, 0, 0.18);
+
+    transition: all 0.4s ease;
+
+    animation: coCardReveal .8s ease both;
+}
+
+/* Golden glow */
+
+#sec-1d5f .cms-achievements-root .cms-activity-card::before {
+    content: "";
+    position: absolute;
+    width: 210px;
+    height: 210px;
+    top: -110px;
+    right: -100px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(245, 202, 119, 0.24),
+        transparent 70%
+    );
+
+    transition: all 0.45s ease;
+    pointer-events: none;
+}
+
+/* Achievement hover */
+
+#sec-1d5f .cms-achievements-root .cms-activity-card:hover {
+    transform: translateY(-10px);
+
+    border-left-color: #ffd77e;
+
+    box-shadow:
+        0 17px 38px rgba(0, 0, 0, 0.28),
+        0 0 18px rgba(224, 182, 105, 0.17);
+}
+
+#sec-1d5f .cms-achievements-root .cms-activity-card:hover::before {
+    transform: scale(1.5);
+}
+
+/* Achievement title */
+
+#sec-1d5f .cms-achievements-root .cms-activity-card h3 {
+    color: #fff5df !important;
+    font-family: 'Titillium Web', sans-serif !important;
+    font-size: 1.45rem !important;
+    font-weight: 700;
+
+    line-height: 1.5 !important;
+
+    margin: 13px 0 16px !important;
+}
+
+/* Achievement description */
 
 #sec-1d5f .cms-achievements-root .cms-activity-card p {
-    color: #e5ece7;
-    font-size: 0.96rem;
-    line-height: 1.75;
+    color: #e4eee8 !important;
+    font-family: 'Source Sans Pro', sans-serif;
+
+    font-size: 1.04rem !important;
+    line-height: 1.85 !important;
 }
 
-#sec-1d5f .cms-achievements-root .cms-card-links a {
-    color: #ffcf85;
+/* Achievement date and category */
+
+#sec-1d5f .cms-activity-meta {
+    display: inline-block;
+
+    background: rgba(245, 202, 119, 0.13);
+    border: 1px solid rgba(245, 202, 119, 0.4);
+
+    color: #ffd17d !important;
+
+    padding: 6px 12px;
+    border-radius: 30px;
+
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+/* Achievement links */
+
+#sec-1d5f .cms-card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+#sec-1d5f .cms-card-links a {
+    display: inline-block;
+
+    padding: 7px 15px;
+    border: 1px solid #d9b66d;
+    border-radius: 7px;
+
+    color: #ffda91 !important;
+    background: rgba(255,255,255,0.07);
+
+    font-family: 'Titillium Web', sans-serif;
     font-weight: 600;
-    text-decoration: none;
-    border-bottom: 1px solid #ffcf85;
-    transition: all 0.25s ease;
+    text-decoration: none !important;
+
+    transition: all 0.3s ease;
 }
 
-#sec-1d5f .cms-achievements-root .cms-card-links a:hover {
+#sec-1d5f .cms-card-links a:hover {
+    background: #f2ca7b;
+    color: #183e36 !important;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+/* 5. Elegant section headings */
+
+#carousel_be25 .u-group-1,
+#carousel_webdev .u-group-1 {
+    border-radius: 12px;
+    box-shadow: 0 7px 20px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+#carousel_be25 .u-group-1 .u-text-1,
+#carousel_webdev .u-group-1 .u-text-1 {
+    font-family: 'Titillium Web', sans-serif !important;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    font-size: 2.15rem;
+}
+
+#sec-2446 .u-text-1 {
+    font-family: 'Titillium Web', sans-serif !important;
     color: #ffffff;
-    border-bottom-color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 0 3px 12px rgba(0,0,0,0.3);
 }
 
 
-/* 3. Responsive layout */
+/* 6. Smooth card entrance */
+
+@keyframes coCardReveal {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Slight stagger between cards */
+
+.cms-activity-card:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.cms-activity-card:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.cms-activity-card:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+
+/* 7. Keyboard accessibility */
+
+.cms-activity-card a:focus-visible {
+    outline: 3px solid #e5ba69;
+    outline-offset: 4px;
+}
+
+
+/* 8. Mobile responsive design */
 
 @media (max-width: 767px) {
+    #carousel_be25 .cms-activity-grid,
+    #carousel_webdev .cms-activity-grid,
     #sec-1d5f .cms-achievements-root {
         grid-template-columns: 1fr;
-        margin: 20px 12px 35px;
+        margin: 22px 12px 35px;
+        gap: 17px;
     }
 
-    #carousel_be25 .cms-leadership-root,
-    #carousel_webdev .cms-showcase-root {
-        margin: 20px 12px 35px;
+    #carousel_be25 .cms-activity-card,
+    #carousel_webdev .cms-activity-card,
+    #sec-1d5f .cms-achievements-root .cms-activity-card {
+        padding: 22px;
+    }
+
+    #carousel_be25 .cms-activity-card h3,
+    #carousel_webdev .cms-activity-card h3,
+    #sec-1d5f .cms-achievements-root .cms-activity-card h3 {
+        font-size: 1.2rem !important;
     }
 }
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .cms-activity-card {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .cms-activity-card:hover {
+        transform: none !important;
+    }
+}
+
