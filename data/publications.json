@@ -111,19 +111,20 @@
     "venue": "2025 Korea Smart Media Society & Korea Electronic Transactions Society Spring Conference, Chung-Ang University, Seoul, Korea",
     "venueUrl": "",
     "year": "2025",
-    "status": "Accepted",
+    "status": "Published",
     "doi": "",
-    "url": "https://kism.jams.or.kr/co/locale.kci;jsessionid=aBS5n7EhP8MYpyqmsDBTtFX728p74Yjl3EKa1RZept3a7RKZUKV7i1xasaTLYdMM.JAMSWAS2_servlet_engine1?lang=en_US",
-    "pdfUrl": "",
-    "abstract": "Code completion is a key feature in modern integrated development environments (IDEs), aiding\n                                    developers in improving coding efficiency. While traditional methods rely on prefix-based filtering\n                                    and static ranking, LR-parsing-based approaches offer structural candidates from language syntax\n                                    as code suggestions to the user, but are limited by manual refinement. Recently, large language\n                                    models (LLMs) have enhanced code completion without explicit knowledge of language grammar in\n                                    the given prompt. This study investigates whether incorporating LR grammar-based structural\n                                    candidates into LLM-driven code completion improves performance. Experiments using SacreBLEU\n                                    and SequenceMatcher on Microsoft Small Basic and C show no significant (accuracy) gain,\n                                    suggesting LLMs may already internalize grammar or need alternative evaluation.",
+    "url": "https://www.researchgate.net/publication/394481258_A_Comparative_Analysis_of_Grammar_Provision_in_LLM-based_Code_Completion_using_LR_parsing",
+    "pdfUrl": "https://www.researchgate.net/publication/394481258_A_Comparative_Analysis_of_Grammar_Provision_in_LLM-based_Code_Completion_using_LR_parsing",
+    "abstract": "Code completion is a key feature in modern integrated development environments (IDEs), aiding developers in improving coding efficiency. While traditional methods rely on prefix-based filtering and static ranking, LR-parsing-based approaches offer structural candidates from language syntax as code suggestions to the user, but are limited by manual refinement. Recently, large language models (LLMs) have enhanced code completion without explicit knowledge of language grammar in the given prompt. This study investigates whether incorporating LR grammar-based structural candidates into LLM-driven code completion improves performance. Experiments using SacreBLEU and SequenceMatcher on Microsoft Small Basic and C show no significant (accuracy) gain, suggesting LLMs may already internalize grammar or need alternative evaluation.",
     "links": [
       {
         "label": "Conference Link",
         "url": "https://kism.jams.or.kr/co/locale.kci;jsessionid=aBS5n7EhP8MYpyqmsDBTtFX728p74Yjl3EKa1RZept3a7RKZUKV7i1xasaTLYdMM.JAMSWAS2_servlet_engine1?lang=en_US"
       }
     ],
-    "legacyRank": 8,
-    "createdAt": "2000-01-07T00:00:00Z"
+    "legacyRank": "8",
+    "createdAt": "2000-01-07T00:00:00Z",
+    "updatedAt": "2026-12-19T09:18:09.937Z"
   },
   {
     "id": "pub-7",
