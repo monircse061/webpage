@@ -49059,4 +49059,16 @@ html {
     font-size: 18px;
 }
 
+/* Wider page layout: reduce left and right margins */
+@media (min-width: 1200px) {
+
+    body.u-body > header .u-sheet,
+    body.u-body > section > .u-sheet,
+    body.u-body > div#cms-publications-root .cms-publication > .u-sheet,
+    body.u-body > div#cms-research-projects-root .cms-research-project > .u-sheet {
+
+        width: min(94vw, 1600px) !important;
+    }
+}
+
 /*end-variables base-font-size*/
