@@ -40,24 +40,25 @@
   },
   {
     "id": "pub-11",
-    "title": "AQuaDepth: Adaptive Quality Enhancement and Diffusion-Based Restoration Framework for Accurate Underwater Depth Estimation Using Vision Transformers",
-    "authors": "Dabbrata Das, Mahshar Yahan, Md Monir Ahammod Bin Atique, and Ashad Kabir",
-    "venue": "IEEE Transactions on Emerging Topics in Computing",
-    "venueUrl": "",
-    "year": "",
+    "title": "AquaDepth: Structure-Conditioned Diffusion Restoration for Underwater Image Enhancement and Perceptual Depth Map Quality Improvement",
+    "authors": "Dabbrata Das, Md Monir Ahammod Bin Atique, Mahshar Yahan, and Ashad Kabir",
+    "venue": "Circuits, Systems, and Signal Processing",
+    "venueUrl": "https://link.springer.com/journal/34",
+    "year": "2026",
     "status": "Under Review",
     "doi": "",
-    "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6245516",
+    "url": "",
     "pdfUrl": "",
-    "abstract": "Accurate depth estimation is a fundamental requirement in underwater vision, but it is severely hindered by haze,\nlow contrast, and colour distortions that degrade image quality and obscure structural details. To address these chal-\nlenges, we propose a completely new three-stage hybrid framework for depth prediction that sequentially integrates\nenhancement, restoration, and depth estimation. In the first stage, underwater images are enhanced using de-hazing,\ncontrast-limited adaptive histogram equalization, and edge refinement to improve visibility and structural clarity. In\nthe second stage, a generative restoration process with Stable Diffusion is applied to recover subtle object boundaries\nand fine textures often overlooked or vague in conventional approaches. Finally, in the third stage, depth predic-\ntion is performed using a transformer-based vision model, ensuring that both global clarity and fine structural details\ncontribute to reliable perception. Evaluation on the UIEB and LSUI datasets demonstrates the effectiveness of the\nframework, achieving an NIQE score of 3.02 and a UIQM score of 3.08, surpassing state-of-the-art enhancement\ntechniques. Quantitative and qualitative results confirm that the proposed approach produces high-quality enhanced\nimages, enabling depth maps with superior depth separation, clearer structural details, and improved scene consis-\ntency, leading to more accurate and visually reliable depth perception.",
+    "abstract": "Underwater depth estimation is primarily constrained by the interplay between image quality and prediction accuracy in computer vision. Degraded inputs result in state-of-the-art depth methods to yield unreliable maps, while existing enhancement techniques are designed for visual quality rather than geometric fidelity. In this study, we propose AquaDepth, a novel three-stage hybrid framework that sequentially enhances structural clarity, applies text-conditioned diffusion restoration to recover natural colour and texture, and utilizes a Vision Transformer with a global receptive field to estimate depth. Each stage is specially designed to prevent the degradation artifacts of the subsequent stage. Critically, the improvement stage stabilises scene geometry and color balance before applying the generative diffusion model, preventing hallucinated structural distortions that occur when diffusion is applied straight to raw degraded underwater images. Evaluation on the UIEB and LSUI popular datasets, AquaDepth demonstrates the best NIQE (3.02) and the highest UIQM (3.68) among seven cutting-edge enhancement methods, while the produced depth maps reveal improved perceptual structural consistency as measured by NIQE and UIQM. In the lack of ground-truth underwater depth annotation data, depth quality is assessed using perceptual metrics; both quantitative and qualitative results show that the proposed framework significantly improves depth map clarity, object recognition, and spatial consistency, making it suitable for applications in autonomous underwater robotics and marine exploration.",
     "links": [
       {
-        "label": "Journal Link",
-        "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6245516"
+        "label": "Preprint",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7685558"
       }
     ],
-    "legacyRank": 11,
-    "createdAt": "2000-01-10T00:00:00Z"
+    "legacyRank": "11",
+    "createdAt": "2000-01-10T00:00:00Z",
+    "updatedAt": "2026-12-19T09:00:15.745Z"
   },
   {
     "id": "pub-10",
