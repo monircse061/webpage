@@ -24,18 +24,6 @@
     "updatedAt": "2026-12-19T12:02:11.802Z"
   },
   {
-    "id": "cert-course-3",
-    "title": "Python 101 for Data Science (cognitiveclass.ai / IBM Developer Skills Network)",
-    "date": "",
-    "category": "Artificial Intelligence",
-    "description": "Online course listed on the original portfolio.",
-    "imageUrl": "",
-    "url": "",
-    "links": [],
-    "createdAt": "2000-01-19T00:00:00Z",
-    "updatedAt": "2026-12-19T12:05:27.951Z"
-  },
-  {
     "id": "cert-gallery-1",
     "title": "Python for Data Science Professional Certificate",
     "date": "2021-03-25",
