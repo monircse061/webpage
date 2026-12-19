@@ -8,7 +8,9 @@
     "profileImageUrl": "images/monir_formal_pic.jpg",
     "resumeUrl": "",
     "researchIntro": "I am highly interested in research fields.",
-    "researchInterests": "Large Language Model (ChatGPT, Llama), Artificial Intelligence, Machine Learning",
+    "researchInterests": [
+      "Trustworthy AI (XAI), Medical Computer Vision, AI in Healthcare, Large Language Models (LLMs), LLM Reliability and Robustness, AI Safety, and Software Engineering"
+    ],
     "coCurricularIntro": "Out of my academic life, I try to take on roles in various on and off campus activities. I have taken on leadership and volunteering roles and received awards and scholarships in recognition of my academic achievements. I am an avid fan of sports and humanitarian activities.",
     "linkedinUrl": "https://www.linkedin.com/in/monirahammod/",
     "githubUrl": "https://github.com/monircse061",
@@ -17,6 +19,8 @@
     "email": "monirahammod097@gmail.com",
     "supervisorName": "Kwanghoon Choi",
     "supervisorUrl": "https://kwanghoon.github.io/",
-    "labUrl": "https://kwanghoon.github.io/students.html"
+    "labUrl": "https://kwanghoon.github.io/students.html",
+    "createdAt": "2026-12-19T08:54:40.464Z",
+    "updatedAt": "2026-12-19T08:54:40.464Z"
   }
 ]
