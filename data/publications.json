@@ -1,24 +1,20 @@
 [
   {
     "id": "pub-13",
-    "title": "A Deep Multimodal Approach for Accurate Bangla Handwritten Character and Digit Classification",
-    "authors": "Md Monir Ahammod Bin Atique, Md. Morshed Ali",
-    "venue": "IEEE Transactions on Emerging Topics in Computing",
+    "title": "Multimodal Semantic Fusion Architecture for Bangla Handwritten Character and Digit Recognition: Dataset Benchmarking and Additional OCR Evaluations",
+    "authors": "Md Monir Ahammod Bin Atique, Mohsin Hossain, and Abu Omayer",
+    "venue": "Journal of Visual Communication and Image Representation",
     "venueUrl": "",
     "year": "",
     "status": "Under Review",
-    "doi": "",
-    "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6245516",
+    "doi": "https://arxiv.org/pdf/2612.09931",
+    "url": "https://www.sciencedirect.com/journal/journal-of-visual-communication-and-image-representation",
     "pdfUrl": "",
-    "abstract": "The identification of handwritten Bengali letters and digits continues to present a significant challenge in optical character recognition (OCR) \n                                    because of the script's intrinsic complexity, visual similarity between characters, and the diversity of handwriting styles.  Existing collection of data and classification models frequently fail to \n                                    encompass this variability, hence constraining effective implementation in practical educational and administrative contexts.  This research presents a new and comprehensive dataset of handwritten \n                                    Bengali script, rigorously gathered from more than 100 primary schools across several districts.  The collection includes diverse handwriting examples from young learners, comprising 50 fundamental \n                                    characters and 10 digits, and provides detailed representation of spatial and chronological variations.....",
-    "links": [
-      {
-        "label": "Journal Link",
-        "url": "https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6245516"
-      }
-    ],
-    "legacyRank": 13,
-    "createdAt": "2000-01-12T00:00:00Z"
+    "abstract": "The similarity of letter forms, incomplete strokes and considerable variations in handwriting among young students\nstill make it difficult to recognize isolated Bangla characters and digits. We explore this problem on a 60-class dataset\nof 24,420 handwritten images from primary schools in Bangladesh, and evaluate nine image-based architectures\nalong with a Multimodal Semantic Fusion Network (MSFN). The visual branch uses VGG16 features, while the\nsemantic branch creates class representations with multilingual BERT. We describe the feature projection and two\nfusion formulations considered in the study. In the primary-school dataset, a custom deep convolutional neural network\nachieved a test accuracy of 94.26%. In the MSFN experiment, the test accuracy achieved was 99.61%. We further\nanalyze four Bangla OCR evaluations with 60, 46, 50 and 49 classes and report the test accuracies as 94.92%, 97.44%,\n98.25% and 100.00% respectively. Class-wise results, agreement measures and experimental figures demonstrate\nimportant differences between datasets not captured by accuracy alone. The results allow for detailed benchmark\nreporting and motivate controlled experiments for visual–semantic fusion and generalization to unseen writers.",
+    "links": [],
+    "legacyRank": "13",
+    "createdAt": "2000-01-12T00:00:00Z",
+    "updatedAt": "2026-12-19T04:58:15.317Z"
   },
   {
     "id": "pub-12",
