@@ -6,14 +6,15 @@
     "venue": "Neurocomputing",
     "venueUrl": "",
     "year": "2026",
-    "legacyRank": 16,
+    "legacyRank": "16",
     "status": "In Preparation",
     "doi": "",
     "url": "",
-    "pdfUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7685558",
+    "pdfUrl": "https://drive.google.com/file/d/1yykIFn366tOk11O9me65w0pOZRKyqL-O/view?usp=sharing",
     "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressive and fatal neurodegenerative disorder that severely affects motor\ncontrol, with speech impairment (dysarthria) emerging as one of the earliest and most prevalent clinical manifesta-\ntions. Conventional diagnosis relies on extensive clinical evaluations and subjective rating scales, often leading to\ndelayed diagnosis and increased patient burden. In this study, we propose a robust machine learning (ML) framework\nfor automatic ALS recognition using acoustic speech features, with a particular focus on explainability and gener-\nalization. Experiments are conducted on the publicly available VOC-ALS dataset, which contains sustained vowels\nand diadochokinetic syllables recorded in controlled clinical conditions. A comprehensive set of acoustic features\nis extracted using multiple toolkits, including openSMILE, Praat (Parselmouth), and Librosa, covering phonatory,\nspectral, prosodic, and voice quality characteristics. To address feature redundancy and improve robustness, several\nfeature selection strategies are systematically applied, including recursive feature elimination with cross-validation\n(RFECV), LASSO regularization, and non-parametric statistical tests. Twelve state-of-the-art machine learning clas-\nsifiers are evaluated under a unified cross-validation protocol. Experimental results demonstrate that the proposed\nframework consistently outperforms prior ALS voice-based classification approaches on the VOC-ALS dataset. The\nintegration of diverse acoustic features with principled feature selection yields significant performance gains and im-\nproved model stability across different speech tasks. Furthermore, feature importance analysis provides clinically\nmeaningful insights into vocal biomarkers associated with ALS-related dysarthria. These findings highlight the po-\ntential of acoustic speech analysis as a non-invasive, cost-effective, and explainable tool for early ALS screening and\nremote monitoring",
     "links": [],
-    "createdAt": "2026-12-19T09:36:20.189Z"
+    "createdAt": "2026-12-19T09:36:20.189Z",
+    "updatedAt": "2026-12-19T09:49:19.544Z"
   },
   {
     "id": "3b651e97-4900-43f8-bc29-0586b07c90fd",
