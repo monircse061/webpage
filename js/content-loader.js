@@ -93,7 +93,7 @@
       const period=[item.startDate,item.endDate].filter(Boolean).join(' – ');
       const course=safeUrl(item.courseUrl)?` <span class="u-text-palette-4-base">${link(item.courseUrl,'[courses]')}</span>`:'';
       const details=[item.employmentType,item.location].filter(Boolean).join(' · ');
-      return `<span class="u-text-palette-1-base">[${esc(period)}]</span> ${esc(item.position||'')} <strong>${esc(item.organization||'')}</strong>${details?` <span class="cms-subdetail">(${esc(details)})</span>`:''}${course}${item.description?`<br><small>${esc(item.description)}</small>`:''}<br><br>`;
+      return `<span class="u-text-palette-1-base">[${esc(period)}]</span> ${esc(item.position||'')} <strong>${esc(item.organization||'')}</strong>${details?` <span class="cms-subdetail">(${esc(details)})</span>`:''}${course}${item.description?`<br><small>${esc(item.description)}</small>`:''}<br>`;
     }).join('');
   }
   function renderMilestones(items){
