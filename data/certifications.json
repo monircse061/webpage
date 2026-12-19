@@ -35,17 +35,6 @@
     "createdAt": "2000-01-19T00:00:00Z"
   },
   {
-    "id": "cert-course-4",
-    "title": "Complete Excel Guide 2021 (Udemy)",
-    "date": "",
-    "category": "Office",
-    "description": "Online course listed on the original portfolio.",
-    "imageUrl": "",
-    "url": "",
-    "links": [],
-    "createdAt": "2000-01-18T00:00:00Z"
-  },
-  {
     "id": "cert-gallery-1",
     "title": "Python for Data Science Professional Certificate",
     "date": "2021-03-25",
