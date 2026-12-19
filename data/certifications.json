@@ -5,10 +5,11 @@
     "date": "",
     "category": "Coding",
     "description": "Online course listed on the original portfolio.",
-    "imageUrl": "",
+    "imageUrl": "uploads/1797681477418-7652e84c-python1.PNG",
     "url": "",
     "links": [],
-    "createdAt": "2000-01-21T00:00:00Z"
+    "createdAt": "2000-01-21T00:00:00Z",
+    "updatedAt": "2026-12-19T11:58:02.109Z"
   },
   {
     "id": "cert-course-2",
