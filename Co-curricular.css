@@ -975,3 +975,148 @@
 .cms-certificate-body p{line-height:1.55;color:#555;}
 .cms-certificate-meta{font-size:.87rem;color:#a66b28;font-weight:600;}
 @media(max-width:767px){.cms-activity-grid,.cms-certifications-root{grid-template-columns:1fr;padding:18px 14px}.cms-course-period{margin:14px 12px;padding:16px}.cms-certificate-card img{height:190px}}
+
+/* ==========================================
+   IMPROVED CO-CURRICULAR PAGE DESIGN
+   ========================================== */
+
+/* 1. Leadership and Web Development cards */
+
+#carousel_be25 .cms-leadership-root,
+#carousel_webdev .cms-showcase-root {
+    max-width: 1100px;
+    margin: 35px auto 55px;
+    gap: 22px;
+}
+
+#carousel_be25 .cms-activity-card,
+#carousel_webdev .cms-activity-card {
+    background: #f1f2f3;
+    border: 1px solid #d5d9dc;
+    border-top: 4px solid #d99b42;
+    border-radius: 8px;
+    padding: 25px;
+    color: #343a40;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    transition: all 0.3s ease;
+}
+
+#carousel_be25 .cms-activity-card:hover,
+#carousel_webdev .cms-activity-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(0,0,0,0.20);
+    border-top-color: #ec8700;
+}
+
+#carousel_be25 .cms-activity-card h3,
+#carousel_webdev .cms-activity-card h3 {
+    color: #34495e;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+#carousel_be25 .cms-activity-card p,
+#carousel_webdev .cms-activity-card p {
+    color: #4b5563;
+    font-size: 0.96rem;
+    line-height: 1.75;
+}
+
+#carousel_be25 .cms-activity-meta,
+#carousel_webdev .cms-activity-meta {
+    color: #98631f;
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+#carousel_be25 .cms-card-links a,
+#carousel_webdev .cms-card-links a {
+    color: #176b87;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #176b87;
+    transition: all 0.25s ease;
+}
+
+#carousel_be25 .cms-card-links a:hover,
+#carousel_webdev .cms-card-links a:hover {
+    color: #d97706;
+    border-bottom-color: #d97706;
+}
+
+
+/* 2. Achievements, Awards and Scholarship */
+
+#sec-1d5f .cms-achievements-root {
+    max-width: 1100px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin: 35px auto 55px;
+}
+
+#sec-1d5f .cms-achievements-root .cms-activity-card {
+    background: linear-gradient(145deg, #40594d, #34483e);
+    border: 1px solid #647b6d;
+    border-left: 5px solid #e5b45b;
+    border-radius: 10px;
+    padding: 25px 27px;
+    color: #f5f5f0;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.18);
+    transition: all 0.3s ease;
+}
+
+#sec-1d5f .cms-achievements-root .cms-activity-card:hover {
+    transform: translateY(-5px);
+    border-left-color: #ffc76a;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+#sec-1d5f .cms-activity-meta {
+    color: #f4c777;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+#sec-1d5f .cms-achievements-root .cms-activity-card h3 {
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 10px 0 14px;
+}
+
+#sec-1d5f .cms-achievements-root .cms-activity-card p {
+    color: #e5ece7;
+    font-size: 0.96rem;
+    line-height: 1.75;
+}
+
+#sec-1d5f .cms-achievements-root .cms-card-links a {
+    color: #ffcf85;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #ffcf85;
+    transition: all 0.25s ease;
+}
+
+#sec-1d5f .cms-achievements-root .cms-card-links a:hover {
+    color: #ffffff;
+    border-bottom-color: #ffffff;
+}
+
+
+/* 3. Responsive layout */
+
+@media (max-width: 767px) {
+    #sec-1d5f .cms-achievements-root {
+        grid-template-columns: 1fr;
+        margin: 20px 12px 35px;
+    }
+
+    #carousel_be25 .cms-leadership-root,
+    #carousel_webdev .cms-showcase-root {
+        margin: 20px 12px 35px;
+    }
+}
