@@ -434,3 +434,62 @@
 .cms-certificate-body p{line-height:1.55;color:#555;}
 .cms-certificate-meta{font-size:.87rem;color:#a66b28;font-weight:600;}
 @media(max-width:767px){.cms-activity-grid,.cms-certifications-root{grid-template-columns:1fr;padding:18px 14px}.cms-course-period{margin:14px 12px;padding:16px}.cms-certificate-card img{height:190px}}
+/* Academic project link buttons */
+
+.cms-academic-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.cms-academic-links a.cms-project-link {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 7px;
+    color: #ffffff !important;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none !important;
+    border: 1px solid transparent;
+    transition: all 0.25s ease;
+}
+
+/* Different button colors */
+
+.cms-academic-links .cms-link-github {
+    background-color: #24292f;
+}
+
+.cms-academic-links .cms-link-pdf {
+    background-color: #c0392b;
+}
+
+.cms-academic-links .cms-link-code {
+    background-color: #2563eb;
+}
+
+.cms-academic-links .cms-link-demo {
+    background-color: #07865b;
+}
+
+.cms-academic-links .cms-link-other {
+    background-color: #7048a8;
+}
+
+/* Hover effects */
+
+.cms-academic-links a.cms-project-link:hover {
+    color: #ffffff !important;
+    text-decoration: none !important;
+    transform: translateY(-3px);
+    filter: brightness(0.85);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Keyboard accessibility */
+
+.cms-academic-links a.cms-project-link:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
