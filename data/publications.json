@@ -180,7 +180,7 @@
     "venue": "Journal of Computer Systems Science and Engineering, 2024",
     "venueUrl": "",
     "year": "2024",
-    "status": "Accepted",
+    "status": "Published",
     "doi": "",
     "url": "https://www.techscience.com/csse/v49n1/63444",
     "pdfUrl": "",
@@ -191,8 +191,9 @@
         "url": "https://www.techscience.com/csse/v49n1/63444"
       }
     ],
-    "legacyRank": 5,
-    "createdAt": "2000-01-04T00:00:00Z"
+    "legacyRank": "5",
+    "createdAt": "2000-01-04T00:00:00Z",
+    "updatedAt": "2026-12-19T09:21:06.394Z"
   },
   {
     "id": "pub-4",
