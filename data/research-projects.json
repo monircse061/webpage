@@ -1,5 +1,18 @@
 [
   {
+    "id": "75c5c019-ee67-468a-baae-ccfd7bb47716",
+    "title": "Bilingual Speech-Based Stress & Emotion Detection",
+    "description": "This project investigates whether speech characteristics, together with student-reported mental-health and academic/lifestyle information, can support the study of stress and emotional states among university students in Bangladesh. The planned speech component focuses on Bangla and English and uses a short, controlled protocol inspired by established acute-stress paradigms, including the Trier Social Stress Test (TSST).\n\nThe research is designed as a non-invasive research and screening-support pipeline. It is intended to complement existing university counselling and student-support services, not to replace professional assessment or provide a clinical diagnosis.\n\nThe project combines two related research streams:\n\nTabular questionnaire stream: student demographics, GAD-7 anxiety items, PHQ-9 depression items, and self-reported academic and lifestyle indicators.\nBilingual speech stream: short Bangla and English speech recordings collected under neutral, task-based, stress-elicitation, and recovery conditions, subject to the approved protocol and participant consent.",
+    "technologies": "Tabular baseline: Logistic Regression, SVM, tree-based machine-learning models\nSpeech acoustic baseline: Logistic Regression, SVM, XGBoost\nSpectrogram-based model: CNN or CNN–LSTM using log-Mel representations\nPretrained speech model: wav2vec 2.0 / WavLM representations or fine-tuning where feasible\nMultimodal fusion: Concatenate pooled speech embeddings and tabular features, followed by an MLP",
+    "role": "Lead Developer",
+    "year": "2026",
+    "githubUrl": "https://github.com/monircse061/Bilingual-Speech-Based-Stress-Emotion-Detection",
+    "paperUrl": "",
+    "imageUrl": "",
+    "links": [],
+    "createdAt": "2026-12-19T09:55:49.298Z"
+  },
+  {
     "id": "research-project-1",
     "title": "Development of an on-Premise AI Product Recommendation Model Using Open-Source LLM",
     "description": "As part of my MSc AI project in collaboration with Narosu Co., Ltd., I am developing an on-premise AI-powered product recommendation system tailored for independent online store operators. While large marketplaces benefit from advanced AI models, smaller vendors often lack such capabilities. This project bridges that gap by delivering a localized, privacy-preserving, conversational AI chatbot that recommends products based on semantic understanding of customer input.",
