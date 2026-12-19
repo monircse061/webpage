@@ -77,17 +77,6 @@
     "createdAt": "2026-12-19T12:14:01.828Z"
   },
   {
-    "id": "a0e10ca4-b5f0-401a-9fca-e847ce374000",
-    "institution": "Uttara University",
-    "term": "Fall 2026",
-    "year": "2026",
-    "courseCode": "CSE0611101",
-    "courseTitle": "Discrete Mathematics",
-    "details": "",
-    "courseUrl": "",
-    "createdAt": "2026-12-19T10:02:20.778Z"
-  },
-  {
     "id": "teaching-uu-1",
     "institution": "Uttara University",
     "term": "Fall 2025",
