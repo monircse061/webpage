@@ -64,22 +64,23 @@
     "id": "pub-10",
     "title": "Improving LLM based Code Completion Using LR Parsing and Its Evaluation",
     "authors": "Md Monir Ahammod Bin Atique, Hyeon-Ah Moon, Isao Sasano, and Kwanghoon Choi",
-    "venue": "Journal of Computer Languages, Elsevier (2025)",
+    "venue": "Journal of Computer Languages, Elsevier",
     "venueUrl": "",
     "year": "2025",
-    "status": "Accepted",
-    "doi": "",
+    "status": "Published",
+    "doi": "https://doi.org/10.1016/j.cola.2025.101352",
     "url": "https://www.sciencedirect.com/science/article/abs/pii/S2590118425000383",
-    "pdfUrl": "",
-    "abstract": "Code completion is a crucial feature in modern IDEs, improving programming efficiency.\n                                    Traditional systems rely on prefix filtering and static ranking but often overwhelm users with\n                                    lengthy, alphabetically sorted lists. Recent research has introduced LR-parsing-based approaches\n                                    that derive completion candidates from language syntax and compute their ranks using open-\n                                    source programs; however, these methods only suggest structural candidates, requiring manual\n                                    refinement into complete code. To address this, we propose a hybrid method that integrates LR\n                                    parsing with LLMs to enhance accuracy and usability. Our approach refines structural candidates\n                                    using LR parsing into textual code suggestions via an LLM, referencing a database of ranked\n                                    candidates from open-source programs. This combines the syntactic precision of LR parsing\n                                    with the generative capabilities of LLMs. This study examines whether LLMs benefit from LR\n                                    structural candidates in code completion. By comparing completions with and without these\n                                    candidates, we assess their impact. Building on prior research, we also explore how leveraging\n                                    top-ranked structural candidates can effectively enhance LLM-based code completion precision.\n                                    We also demonstrate our method through VSCode extensions for Microsoft Small Basic and C.\n                                    As a language-agnostic solution, our system applies to any language with a defined LR grammar.\n                                    Our findings suggest that integrating LR parsing with LLM-based completion improves both\n                                    accuracy and usability, paving the way for more effective code completion in modern IDEs.",
+    "pdfUrl": "https://drive.google.com/file/d/1nrpSh7BH6m04O1gOxGRz6xQPVopOQh2F/view",
+    "abstract": "Code completion is a crucial feature in modern IDEs, improving programming efficiency. Traditional systems rely on prefix filtering and static ranking but often overwhelm users with lengthy, alphabetically sorted lists. Recent research has introduced LR-parsing-based approaches that derive completion candidates from language syntax and compute their ranks using open-source programs; however, these methods only suggest structural candidates, requiring manual refinement into complete code. To address this, we propose a hybrid method that integrates LR parsing with LLMs to enhance accuracy and usability. Our approach refines structural candidates using LR parsing into textual code suggestions via an LLM, referencing a database of ranked candidates from open-source programs. This combines the syntactic precision of LR parsing with the generative capabilities of LLMs. This study examines whether LLMs benefit from LR structural candidates in code completion. By comparing completions with and without these candidates, we assess their impact. Building on prior research, we also explore how leveraging top-ranked structural candidates can effectively enhance LLM-based code completion precision. We also demonstrate our method through VSCode extensions for Microsoft Small Basic and C. As a language-agnostic solution, our system applies to any language with a defined LR grammar. Our findings suggest that integrating LR parsing with LLM-based completion improves both accuracy and usability, paving the way for more effective code completion in modern IDEs.",
     "links": [
       {
         "label": "Journal Link",
         "url": "https://www.sciencedirect.com/science/article/abs/pii/S2590118425000383"
       }
     ],
-    "legacyRank": 10,
-    "createdAt": "2000-01-09T00:00:00Z"
+    "legacyRank": "10",
+    "createdAt": "2000-01-09T00:00:00Z",
+    "updatedAt": "2026-12-19T09:06:23.664Z"
   },
   {
     "id": "pub-9",
