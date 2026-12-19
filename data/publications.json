@@ -1,5 +1,21 @@
 [
   {
+    "id": "189f664f-6f8f-4653-8217-d2e0d946ff10",
+    "title": "pCARE-CV: A Multi-Dataset Explainable Framework for Cardiovascular Risk Assessment with SHAP-Guided Recommendations and Counterfactual Recourse",
+    "authors": "Md Monir Ahammod Bin Atique, Hasibul Hasan Rupok, Kamal Uddin Sarker, Md. Torikur Rahman, and Mohammad Alauddin",
+    "venue": "AI",
+    "venueUrl": "https://www.mdpi.com/journal/ai",
+    "year": "2026",
+    "legacyRank": 17,
+    "status": "Published",
+    "doi": "https://doi.org/10.3390/ai7120530",
+    "url": "https://doi.org/10.3390/ai7120530",
+    "pdfUrl": "https://doi.org/10.3390/ai7120530",
+    "abstract": "Background: Cardiovascular disease (CVD) remains a leading cause of global mortality, with many risk factors being potentially modifiable, highlighting the importance of early risk assessment. Machine learning (ML) can support accurate CVD risk prediction and provide explanations for individual predictions. However, the practical use of explainable AI (XAI) remains limited by unstable feature rankings across training samples, limited distinction between modifiable and non-modifiable factors, and insufficient verification of whether recommended changes reduce model-estimated risk. Objective: To bridge these gaps, this study introduces pCARE-CV, a unified XAI framework that integrates predictive modeling, bootstrap-based SHapley Additive exPlanations (SHAP) stability analysis, a SHAP-guided recommendation module (SGRM), and multi-method counterfactual (CF) analysis within a single research prototype for interpretable cardiovascular risk assessment, demonstrated through a web application. Methods: Seven ML classifiers were tuned with training-only nested cross-validation and evaluated separately on two synthetic cohorts, EarlyMed (n = 70,000) and HDD-25 (n = 3069), and one real-world cohort, UCI-HDD (n = 920), using multiple predictive performance metrics with bootstrap confidence intervals. SHAP ranking stability was assessed through 200 bootstrap refits using Spearman correlation, Kendall’s tau, and top-k overlap, complemented by a patient-level (local) stability analysis. Multi-Objective Counterfactuals (MOC), Nearest Instance Counterfactual Explanations (NICE), and What-If CF methods were compared on EarlyMed and UCI-HDD for all eligible patients under one shared set of admissible changes and an equal evaluation cap, using validity, sparsity, proximity, plausibility, and predicted probability reduction. The proposed framework is demonstrated through a Streamlit-based research prototype. Results: CatBoost achieved accuracies of 99.35%, 62.38%, and 85.33% on EarlyMed, HDD-25, and UCI-HDD, respectively. Mean bootstrap Spearman correlations of SHAP rankings were 0.887, 0.731, and 0.888, indicating differences in attribution stability across datasets. On EarlyMed, when only modifiable factors could change, an admissible profile below the decision threshold existed for 16.7% of eligible patients; What-If and MOCs recovered 100% and 99.4% of these cases, with mean probability reductions of 0.519 and 0.522, and NICE recovered 4.6% with fewer modifications. On UCI-HDD, the attainable proportion was 6.3%; What-If and MOCs recovered all of these cases and NICE three of seven. Conclusions: pCARE-CV integrates prediction, explanation stability, actionable recommendations, and CF analysis within a single research framework. The results highlight the importance of evaluating predictive performance and explanation stability across datasets, as well as CF explanations in medical domains using multiple complementary criteria. Together, these evaluations can support more transparent and reproducible cardiovascular risk modeling.",
+    "links": [],
+    "createdAt": "2026-12-19T09:51:32.033Z"
+  },
+  {
     "id": "0bef47cc-a5b4-42e0-8a04-652364d35884",
     "title": "ALS Recognition Using Acoustic Features: An Explainable Machine Learning Framework.",
     "authors": "Md Monir Ahammod Bin Atique, Md. Morshed Ali, and Ashad Kabir",
