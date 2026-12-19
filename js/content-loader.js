@@ -7,6 +7,25 @@
     const raw=String(value||'').trim();if(!raw)return'';
     try{const url=new URL(raw,window.location.href);return ['http:','https:'].includes(url.protocol)?url.href:'';}catch(_){return'';}
   };
+    // Original Nicepage publication buttons
+  const publicationButton = (url, label) =>
+    link(url, label, 'u-active-palette-2-base u-border-none u-btn u-btn-round u-button-style u-custom-color-3 u-hover-white u-radius-50');
+  
+  // Original Nicepage research project buttons
+  const researchButton = (url, label) =>
+    link(url, label, 'u-border-none u-btn u-button-style u-hover-palette-5-base u-palette-2-base u-text-body-color');
+  
+  // Original Nicepage text links
+  const pageTextLink = (url, label) =>
+    link(url, label, 'u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-palette-1-base');
+  
+  // Original text links with hover effect
+  const activityTextLink = (url, label) =>
+    link(url, label, 'u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-5-base u-text-palette-1-base');
+  
+  // Original course links
+  const courseTextLink = (url, label) =>
+    link(url, label, 'u-active-none u-border-none u-btn u-button-link u-button-style u-hover-none u-none u-text-hover-palette-2-base u-text-palette-4-base');
   const link=(url,label,cls)=>{const href=safeUrl(url);return href?`<a${cls?` class="${cls}"`:''} href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`:'';};
   async function load(file){try{const response=await fetch(`${BASE}${file}`,{cache:'no-store'});if(!response.ok)return[];const json=await response.json();return Array.isArray(json)?json:[];}catch(error){console.warn(`Could not load ${file}`,error);return[];}}
   function parseDate(value){
@@ -116,9 +135,9 @@
     let root=document.querySelector('#cms-research-projects-root');if(!root){root=document.createElement('div');root.id='cms-research-projects-root';heading.after(root);}
     root.innerHTML=sortNewest(items,'year').map(item=>{
       const links=[];
-      if(item.githubUrl)links.push(link(item.githubUrl,'GitHub'));
-      if(item.paperUrl)links.push(link(item.paperUrl,'Paper / details'));
-      if(Array.isArray(item.links))item.links.forEach(entry=>links.push(link(entry.url,entry.label||'Link')));
+      if(item.githubUrl)links.push(researchButton(item.githubUrl,'GitHub'));
+      if(item.paperUrl)links.push(researchButton(item.paperUrl,'Paper / details'));
+      if(Array.isArray(item.links))item.links.forEach(entry=>links.push(researchButton(entry.url,entry.label||'Link')));
       const img=safeUrl(item.imageUrl);
       return `<section class="u-clearfix u-grey-75 u-section-6 cms-research-project"><div class="u-clearfix u-sheet u-sheet-1"><div class="u-align-left u-expanded-width u-left-0 u-shape u-shape-rectangle u-shape-1"></div><div class="u-clearfix u-expanded-width-xs u-gutter-0 u-layout-custom-xs u-layout-wrap u-layout-wrap-1"><div class="u-layout"><div class="u-layout-row"><div class="u-align-center-sm u-align-left-lg u-align-left-md u-align-left-xl u-container-style u-layout-cell u-left-cell u-size-43-lg u-size-43-md u-size-43-sm u-size-43-xl u-size-60-xs u-layout-cell-1"><div class="u-border-2 u-border-white u-container-layout u-valign-top u-container-layout-1"><h3 class="u-text u-text-1">${esc(item.title||'Untitled project')}</h3>${item.description?`<p class="u-align-left-xs u-text u-text-2">${esc(item.description)}</p>`:''}${item.technologies?`<p class="u-text u-text-3"><strong>Technologies:</strong> ${esc(item.technologies)}</p>`:''}${item.role||item.year?`<p class="u-text u-text-3">${esc([item.role,item.year].filter(Boolean).join(' | '))}</p>`:''}</div></div><div class="u-align-left u-container-style u-layout-cell u-right-cell u-size-17-lg u-size-17-md u-size-17-sm u-size-17-xl u-size-60-xs u-layout-cell-2"><div class="u-border-7 u-border-white u-container-layout u-valign-middle-lg u-valign-middle-md u-valign-middle-sm u-valign-middle-xl u-container-layout-2">${img?`<img src="${esc(img)}" alt="${esc(item.title||'Project image')}" style="max-width:100%;height:auto;margin-bottom:14px;">`:''}${links.filter(Boolean).join('<br><br>')||'<span>Project details</span>'}</div></div></div></div></div></div></section>`;
     }).join('');
