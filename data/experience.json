@@ -1,7 +1,7 @@
 [
   {
     "id": "experience-1",
-    "position": "Lecturer, Department of Computer Science and Engineering",
+    "position": "Senior Lecturer, Department of Computer Science and Engineering",
     "organization": "Uttara University",
     "location": "Bangladesh",
     "startDate": "2026-09",
@@ -9,7 +9,8 @@
     "employmentType": "Full-time",
     "description": "",
     "courseUrl": "Teaching.html",
-    "createdAt": "2026-09-01T00:00:00Z"
+    "createdAt": "2026-09-01T00:00:00Z",
+    "updatedAt": "2026-12-19T04:29:59.297Z"
   },
   {
     "id": "experience-2",
