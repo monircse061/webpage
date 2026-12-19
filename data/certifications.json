@@ -46,17 +46,6 @@
     "createdAt": "2000-01-18T00:00:00Z"
   },
   {
-    "id": "cert-course-5",
-    "title": "5G for Everyone by Qualcomm Wireless Academy (Coursera)",
-    "date": "",
-    "category": "Communication / Wireless",
-    "description": "Online course listed on the original portfolio.",
-    "imageUrl": "",
-    "url": "",
-    "links": [],
-    "createdAt": "2000-01-17T00:00:00Z"
-  },
-  {
     "id": "cert-gallery-1",
     "title": "Python for Data Science Professional Certificate",
     "date": "2021-03-25",
