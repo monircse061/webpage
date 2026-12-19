@@ -281,34 +281,5 @@
     ],
     "legacyRank": 2,
     "createdAt": "2000-01-01T12:00:00Z"
-  },
-  {
-    "id": "pub-1",
-    "title": "Impact of COVID-19 on Mental Health among University Students - A Cohort Machine Learning Analysis in Bangladesh",
-    "authors": "Md. Monir Ahammod, Md. Martuza Ahamad, and Md. Jamal Uddin",
-    "venue": "Education and Information Technologies, Springer Nature",
-    "venueUrl": "https://link.springer.com/journal/10639",
-    "year": "",
-    "status": "Under Review",
-    "doi": "",
-    "url": "https://link.springer.com/journal/10639",
-    "pdfUrl": "https://drive.google.com/file/d/1DNP69HLgrwLjqhHy_jYrfMcgLVHns7Vt/view?usp=drive_link",
-    "abstract": "Bangladeshi university students have been affected both physically and mentally by the outbreak of COVID-19. Our university students' mental health, on the other hand, is not given the same level of attention as their physical health. The purpose of the study is to explore the impacts of this pandemic on the mental health state of Bangladeshi university students. In this paper, after data preprocessing, several machine learning models are developed to automatically and accurately predict mental health status. We observed that the Random Forest algorithm performed the best accuracy (>85%) to predict mental health conditions during or after the COVID-19 circumstance. We also conducted statistical analyses, which revealed the most common and significant predictors (Stable family income, Disruption of daily life, Own income, Sleep status) of mental health conditions during Covid-19. Overall, this work could assist university administrations, government agencies, and health specialists in taking appropriate steps to enhance our students' mental health. This research also suggests proper monitoring, government support, and social awareness during the pandemic and after the pandemic to keep an excellent mental health state of university students.",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://drive.google.com/file/d/1DNP69HLgrwLjqhHy_jYrfMcgLVHns7Vt/view?usp=drive_link"
-      },
-      {
-        "label": "Short View",
-        "url": "https://monircse061.github.io/myportfolio/page-2.html"
-      },
-      {
-        "label": "Link",
-        "url": "https://www.springer.com/journal/10639"
-      }
-    ],
-    "legacyRank": 1,
-    "createdAt": "2000-01-01T00:00:00Z"
   }
 ]
