@@ -199,26 +199,23 @@
     "id": "pub-4",
     "title": "Impact of Covid-19 on Bangladeshi university students mental health: ML and DL analysis",
     "authors": "Md. Monir Ahammod Bin Atique, Md. Ilias Bappi, Kyungbaek Kim, Kwanghoon Choi, Md. Martuza Ahamad, Khondaker Masfiq Reza",
-    "venue": "on medRxiv (Cold Spring Harbor Laboratory Press)",
-    "venueUrl": "",
-    "year": "",
-    "status": "Published",
+    "venue": "2nd Int. Conf. on Emerging Trends in Cybersecurity (ICETCS 2025), UK, Springer",
+    "venueUrl": "https://ritechs.org/conferences/ICETCS2025",
+    "year": "2026",
+    "status": "Accepted",
     "doi": "",
-    "url": "https://www.medrxiv.org/content/10.1101/2024.05.17.24307476v1",
-    "pdfUrl": "",
+    "url": "https://www.medrxiv.org/lookup/doi/10.1101/2024.05.17.24307476",
+    "pdfUrl": "https://www.medrxiv.org/lookup/doi/10.1101/2024.05.17.24307476",
     "abstract": "The Covid-19 outbreak has adversely influenced university students across the world both physically and psychologically. The psychological struggle faced by students, is effected by various factors, including disruptions to daily routines and academic activities, increased reliance on smartphones and the internet, limited social interaction, and confinement to their homes. These impediments reflect a broader issue of imbalance in cognitive health status among them during the pandemic. In Bangladesh, despite having the necessary population to study, understanding the impact of Covid-19 on the mental health status of university students has been limited. Hence, it is imperative to diagnose mental health issues and deal with the underlying reasons in order to enhance students’ psychological well-being, which leads to academic achievement. Nowadays, Artificial Intelligence (AI) based prediction models have the potential to play a crucial role in predicting mental state early. The purpose of the study is to explore the following effects of the pandemic on the mental health of Bangladeshi university students using Machine Learning (ML) and Deep Learning (DL) techniques. A reliable AI prediction system requires real-world data, that was collected by a survey through a Google form (online questionnaires) among 400 students of 16 universities, and the respondents were 253. In this paper, after data preprocessing, ten widely known ML and four DL models were developed to automatically and accurately predict mental well-being during or after the Covid-19 circumstance. According to our findings, the Random Forest (RF) algorithm and Siamese Neural Networks (SNNs) outperformed other models in terms of accuracy (86% and 75%). Additionally, Chi-Square test was conducted, which revealed the five most common and significant predictors (“Stable family income”, “Disruption of daily life”, “Own income”, “Sleep status”, and “Fear of getting infected with Covid-19”) of psychological health conditions. Overall, this work could assist university administrations, government agencies, and health specialists in taking appropriate measures to understand and maintain students’ mental health. This research also suggests proper monitoring, government support, and social awareness during and after the worldwide epidemic to keep an excellent mental health state of university students.",
     "links": [
       {
-        "label": "Link",
-        "url": "https://www.medrxiv.org/content/10.1101/2024.05.17.24307476v1"
-      },
-      {
-        "label": "Paper",
-        "url": "https://www.medrxiv.org/content/10.1101/2024.05.17.24307476v1"
+        "label": "Conference Link",
+        "url": "https://link.springer.com/book/9789819210732"
       }
     ],
-    "legacyRank": 4,
-    "createdAt": "2000-01-03T00:00:00Z"
+    "legacyRank": "4",
+    "createdAt": "2000-01-03T00:00:00Z",
+    "updatedAt": "2026-12-19T09:26:54.090Z"
   },
   {
     "id": "pub-3",
