@@ -1,5 +1,21 @@
 [
   {
+    "id": "3b651e97-4900-43f8-bc29-0586b07c90fd",
+    "title": "DFT-Net: Deep Fine-tuned EfficientNetB0 for Brain Tumor Classification",
+    "authors": "Md. Morshed Ali, Md Monir Ahammod Bin Atique, and Kashfi Shormita Kushal",
+    "venue": "Scientific Reports",
+    "venueUrl": "https://www.nature.com/srep/",
+    "year": "2026",
+    "legacyRank": 15,
+    "status": "Under Review",
+    "doi": "",
+    "url": "",
+    "pdfUrl": "https://drive.google.com/file/d/1xFpav8WRYBcqL27kVZ7qz9kPuoCQgYzA/view",
+    "abstract": "Brain tumors represent one of the most dangerous and life-threatening forms of cancer, with precise and immediate identification\nbeing crucial for the effective treatment of patients. This paper presents DFT-Net (Deep Fine-Tuned EfficientNetB0), an\noptimized framework for MRI-based brain tumor classification that addresses significant shortcomings of existing deep\nlearning models, such as insufficient domain adaptation, data leakage in evaluation protocols, and limited model\ngeneralizability. We propose an extensive deep fine-tuning approach in which all layers of EfficientNetB0 are unfrozen and\ntrained end-to-end, providing full hierarchical feature adaptation to tumor-specific variables. An advanced classifier head\nincludes three progressively narrowing dense layers (1024, 512, 256), incorporates batch normalization, applies progressive\n\ndropout (0.5–0.3), and utilizes L2 regularization to achieve a balance between model capacity and generalization. Leakage-\nfrees stratified five-partition strategy ensures clean evaluation, whereas EarlyStopping and ReduceLROnPlateau support\n\noptimal convergence. On the BRISC 2025 dataset with 6,000 MRI images categorized into four classes, DFT-Net achieves\nan accuracy, precision, recall, and F1-score of 99.83%, notably surpassing ResNet50 at 98.20% and standard\nEfficientNetB0 at 96.20%. Cross-dataset reproducibility evaluation outcomes on two separate datasets (Brain MRI Dataset:\n7023 images; Figshare: 3064 images) demonstrated accuracies of 99.79% and 99.84%, respectively, surpassing previous\nstate-of-the-art results. Therefore, our proposed DFT-Net, with approximately 4-5 million parameters, is a computationally\nefficient, highly generalizable, and reproducible research prototype for automated brain tumor classification.",
+    "links": [],
+    "createdAt": "2026-12-19T09:32:14.065Z"
+  },
+  {
     "id": "8d3b223d-5c2c-4003-bba5-4903b99f4fb8",
     "title": "Explainable Machine Learning Framework for Automotive Fuel Efficiency and CO2 Emission Estimation: A Comparative Study Toward Environmental Sustainability",
     "authors": "Md Monir Ahammod Bin Atique, Md Tareq Zaman, Salman Jahan, Masud Rana, and Jeong-Hun Park",
