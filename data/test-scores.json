@@ -22,22 +22,23 @@
   },
   {
     "id": "test-ielts",
-    "testName": "IELTS",
-    "overall": "",
-    "date": "",
-    "status": "Not reported",
+    "testName": "Duolingo English Test",
+    "overall": "115",
+    "date": "2026-10-18",
+    "status": "Published",
     "verbal": "",
     "quantitative": "",
     "analyticalWriting": "",
-    "listening": "",
-    "reading": "",
-    "writing": "",
-    "speaking": "",
+    "listening": "110",
+    "reading": "115",
+    "writing": "120",
+    "speaking": "115",
     "literacy": "",
     "comprehension": "",
     "conversation": "",
     "production": "",
     "notes": "",
-    "createdAt": "2000-01-01T00:00:00Z"
+    "createdAt": "2000-01-01T00:00:00Z",
+    "updatedAt": "2026-12-19T04:21:41.044Z"
   }
 ]
