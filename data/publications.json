@@ -86,22 +86,23 @@
     "id": "pub-9",
     "title": "A Comparative Analysis of ChatGPT 3.5 and Llama 3 in LLM-Based Code Completion Using LR Parsing",
     "authors": "Md. Monir Ahammod Bin Atique and Kwanghoon Choi",
-    "venue": "Annual Symposium of KIPS 2025 (ASK 2025), Kyungpook National University Daegu Campus, Daegu, Korea",
+    "venue": "Annual Symposium of KIPS 2025 (ASK 2025), Kyungpook National University, Korea",
     "venueUrl": "",
     "year": "2025",
-    "status": "Under Review",
+    "status": "Published",
     "doi": "",
-    "url": "https://www.manuscriptlink.com/society/kips/conference/ask2025",
-    "pdfUrl": "",
-    "abstract": "Modern integrated development environments (IDEs) rely on code completion as a key feature to enhance \n                                    coding efficiency and streamline the developer workflow. Traditional approaches to code completion have often \n                                    relied on rule-based techniques, static ranking, and prefix-based filtering, which pose challenges in terms of \n                                    usability and efficiency. Recent research has introduced LR-parsing-based approaches that generate structural \n                                    candidate suggestions by leveraging language syntax and open-source programs, but they often require manual \n                                    refinement. Meanwhile, recent advancements in large language models (LLMs) have significantly amplified\n                                    predictive performance in code completion tasks. However, despite these progress, the impact of LLM selection on \n                                    LR-parsing based syntax-aware code generation remains underexplored. In this study, we conduct a comparative \n                                    analysis of the performance and impact of two prominent LLMs, ChatGPT 3.5 and Llama 3, within an LR parsing based code completion framework. Our experiments, evaluated using SacreBLEU and SequenceMatcher accuracy \n                                    metrics, reveal that ChatGPT 3.5 achieves higher accuracy than Llama 3, underscoring the importance of selecting \n                                    an appropriate LLM for enhanced code completion. These findings highlight the role of model selection in LLM based code completion using LR parsing. Future research could extend this comparative analysis to a broader \n                                    range of LLMs.",
+    "url": "https://doi.org/10.3745/PKIPS.y2025m05a.580",
+    "pdfUrl": "https://doi.org/10.3745/PKIPS.y2025m05a.580",
+    "abstract": "Modern integrated development environments (IDEs) rely on code completion as a key feature to enhance coding efficiency and streamline the developer workflow. Traditional approaches to code completion have often relied on rule-based techniques, static ranking, and prefix-based filtering, which pose challenges in terms of usability and efficiency. Recent research has introduced LR-parsing-based approaches that generate structural candidate suggestions by leveraging language syntax and open-source programs, but they often require manual refinement. Meanwhile, recent advancements in large language models (LLMs) have significantly amplified predictive performance in code completion tasks. However, despite these progress, the impact of LLM selection on LR-parsing based syntax-aware code generation remains underexplored. In this study, we conduct a comparative analysis of the performance and impact of two prominent LLMs, ChatGPT 3.5 and Llama 3, within an LR parsing-based code completion framework. Our experiments, evaluated using SacreBLEU and SequenceMatcher accuracy metrics, reveal that ChatGPT 3.5 achieves higher accuracy than Llama 3, underscoring the importance of selecting an appropriate LLM for enhanced code completion. These findings highlight the role of model selection in LLM-based code completion using LR parsing. Future research could extend this comparative analysis to a broader range of LLMs.",
     "links": [
       {
         "label": "Conference Link",
         "url": "https://www.manuscriptlink.com/society/kips/conference/ask2025"
       }
     ],
-    "legacyRank": 9,
-    "createdAt": "2000-01-08T00:00:00Z"
+    "legacyRank": "9",
+    "createdAt": "2000-01-08T00:00:00Z",
+    "updatedAt": "2026-12-19T09:15:13.001Z"
   },
   {
     "id": "pub-8",
