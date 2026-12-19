@@ -958,11 +958,12 @@
      margin: 21px auto 0;
  }
 
- .u-section-7 .u-layout-wrap-1 {
-     width: 784px;
-     background-image: none;
-     margin: 19px auto 26px;
- }
+.u-section-7 .u-layout-wrap-1 {
+    width: 100%;
+    max-width: 1100px;
+    background-image: none;
+    margin: 19px auto 26px;
+}
 
  .u-section-7 .u-layout-cell-1 {
      min-height: 156px;
