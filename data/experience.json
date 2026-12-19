@@ -19,10 +19,11 @@
     "location": "South Korea",
     "startDate": "2024-03",
     "endDate": "2025-08",
-    "employmentType": "Research Assistant",
+    "employmentType": "",
     "description": "",
     "courseUrl": "",
-    "createdAt": "2025-08-01T00:00:00Z"
+    "createdAt": "2025-08-01T00:00:00Z",
+    "updatedAt": "2026-12-19T08:49:48.447Z"
   },
   {
     "id": "experience-3",
