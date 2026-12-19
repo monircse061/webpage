@@ -148,7 +148,18 @@
     const heading=sheet.querySelector('h1');
     let root=sheet.querySelector('.cms-academic-projects-root');if(!root){root=document.createElement('div');root.className='cms-academic-projects-root';heading?heading.after(root):sheet.appendChild(root);}
     root.innerHTML=sortNewest(items,'year').map(item=>{
-      const links=(Array.isArray(item.links)?item.links:[]).map(entry=>link(entry.url,`[${entry.label||'Link'}]`)).filter(Boolean).join(' ');
+      const links=(Array.isArray(item.links)?item.links:[]).map(entry=>{
+    const label=String(entry.label||'Link');
+    const key=label.toLowerCase();
+
+    const colorClass=key.includes('github')?'cms-link-github'
+        :key.includes('pdf')?'cms-link-pdf'
+        :key.includes('code')?'cms-link-code'
+        :key.includes('demo')?'cms-link-demo'
+        :'cms-link-other';
+
+    return link(entry.url,`[${label}]`,`cms-project-link ${colorClass}`);
+}).filter(Boolean).join(' ');
       const meta=[item.course,item.technologies,item.year].filter(Boolean).join(' | ');
       return `<article class="cms-academic-project"><div class="cms-academic-meta">${esc(meta)}</div><h3>${esc(item.title||'Untitled project')}</h3>${item.description?`<p>${esc(item.description)}</p>`:''}${links?`<div class="cms-academic-links">${links}</div>`:''}</article>`;
     }).join('');
