@@ -12,18 +12,6 @@
     "updatedAt": "2026-12-19T11:58:02.109Z"
   },
   {
-    "id": "cert-course-2",
-    "title": "Introduction to Python (Analytics Vidhya)",
-    "date": "",
-    "category": "Coding",
-    "description": "Online course listed on the original portfolio.",
-    "imageUrl": "",
-    "url": "",
-    "links": [],
-    "createdAt": "2000-01-20T00:00:00Z",
-    "updatedAt": "2026-12-19T12:02:11.802Z"
-  },
-  {
     "id": "cert-gallery-1",
     "title": "Python for Data Science Professional Certificate",
     "date": "2021-03-25",
