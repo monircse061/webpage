@@ -1,5 +1,18 @@
 [
   {
+    "id": "2816d99d-b727-4510-984e-b9ce2a7f921e",
+    "title": "Zero-Shot Voice-Based Screening of ALS and Parkinson’s Disease",
+    "description": "This project investigates the use of pretrained models in a zero-shot setting for voice-based screening research. The initial models of interest are:\n\nQwen2-Audio: direct audio-language inference.\nFalcon3-Audio: direct audio-language inference, subject to confirming the selected checkpoint's input and inference interface.\nLlama: text-based inference after an automatic speech recognition (ASR) step, unless an audio-capable Llama variant is selected.\nThe main research question is:\n\nCan pretrained models, without task-specific fine-tuning, distinguish voice samples from people with ALS or PD from samples collected from healthy controls?\n\nThe project will evaluate both disease-level predictions and speech-characteristic descriptions. A speech characteristic such as dysarthria is not equivalent to an ALS or PD diagnosis. The analysis must keep these labels separate.",
+    "technologies": "",
+    "role": "Lead Developer",
+    "year": "2026",
+    "githubUrl": "https://github.com/monircse061/Zero-Shot-Voice-Based-Screening-of-ALS-and-Parkinson-s-Disease-Using-Audio-LLMs",
+    "paperUrl": "",
+    "imageUrl": "",
+    "links": [],
+    "createdAt": "2026-12-19T09:58:29.849Z"
+  },
+  {
     "id": "75c5c019-ee67-468a-baae-ccfd7bb47716",
     "title": "Bilingual Speech-Based Stress & Emotion Detection",
     "description": "This project investigates whether speech characteristics, together with student-reported mental-health and academic/lifestyle information, can support the study of stress and emotional states among university students in Bangladesh. The planned speech component focuses on Bangla and English and uses a short, controlled protocol inspired by established acute-stress paradigms, including the Trier Social Stress Test (TSST).\n\nThe research is designed as a non-invasive research and screening-support pipeline. It is intended to complement existing university counselling and student-support services, not to replace professional assessment or provide a clinical diagnosis.\n\nThe project combines two related research streams:\n\nTabular questionnaire stream: student demographics, GAD-7 anxiety items, PHQ-9 depression items, and self-reported academic and lifestyle indicators.\nBilingual speech stream: short Bangla and English speech recordings collected under neutral, task-based, stress-elicitation, and recovery conditions, subject to the approved protocol and participant consent.",
