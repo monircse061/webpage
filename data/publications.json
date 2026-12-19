@@ -18,24 +18,25 @@
   },
   {
     "id": "pub-12",
-    "title": "BanglaEduSet: A Benchmark Dataset of Bangla Handwritten Scripts from Elementary-Level Students.",
-    "authors": "Md Monir Ahammod Bin Atique, Md. Morshed Ali",
-    "venue": "Scientific Data",
+    "title": "BPS2025: A demographically focused dataset of handwritten Bangla primary script for early writer recognition",
+    "authors": "Md. Monir Ahammod Bin Atique et al.",
+    "venue": "Data in Brief",
     "venueUrl": "",
-    "year": "",
-    "status": "Under Review",
-    "doi": "",
-    "url": "https://www.nature.com/sdata/",
+    "year": "2026",
+    "status": "Published",
+    "doi": "https://doi.org/10.1016/j.dib.2026.112700",
+    "url": "",
     "pdfUrl": "",
-    "abstract": "The task of Handwritten Bangla Character Recognition (BHCR) remains challenging due to the script's high morphological similarity between distinct characters and the extreme variation in elementary student handwriting. Conventional Convolutional Neural Networks (CNNs), even when leveraging Transfer Learning, frequently exhibit confusion between visually ambiguous graphemes, resulting in degraded generalization performance.\n\nTo overcome this limitation, we propose a novel Multimodal Fusion architecture that integrates linguistic context with visual feature extraction. The model employs a frozen VGG16 backbone for robust visual feature extraction, and concurrently utilizes a pre-trained Multilingual BERT (mBERT) model to generate a 768-dimensional semantic embedding S for each of the 60 target classes (50 characters and 10 digits). These features are fused via a concatenation layer, enabling the subsequent classification head to resolve visual ambiguity by leveraging semantic information.\n\nThe model was trained on a unique, augmented dataset designed to capture the variability of early educational handwriting styles. This semantic-enhanced approach is demonstrated to significantly improve recognition accuracy and robustness against outlier samples, offering a superior solution for processing complex handwritten indic scripts.",
+    "abstract": "The classification of Bangla characters and digits is a fundamental component of Natural Language Processing (NLP) and computer vision applications. However, despite advancements in handwritten character recognition (HCR) for other languages, recognizing Bangla script remains a formidable challenge, primarily due to its extensive character set, intricate compound forms, and significant stylistic variations. While existing datasets have significantly advanced the field of Bangla HCR, they frequently overlook the complexity and variability of primary-level learners' handwriting. This paper introduces the first extensive Bangla Primary Script 2025 (BPS2025) dataset, a novel, balanced and comprehensive, demographically oriented collection of isolated characters and numerals specially focused young primary school students. The dataset was selectively curated from 500 students, aged 7 to 12 and in grades 2 to 5, across four districts in Bangladesh. It comprises 24,420 raw images across 60 balanced classes, including 50 basic characters and 10 digits, which followed five stage pre-processing pipelines to process the final dataset. The dataset addresses a significant gap in existing benchmarks, which is expected to support future research and real-world educational applications by facilitating the development of robust and accurate recognition models for Bangla script.",
     "links": [
       {
-        "label": "Journal Link",
-        "url": "https://www.nature.com/sdata/"
+        "label": "Github",
+        "url": "https://github.com/monircse061/BPS2025"
       }
     ],
-    "legacyRank": 12,
-    "createdAt": "2000-01-11T00:00:00Z"
+    "legacyRank": "12",
+    "createdAt": "2000-01-11T00:00:00Z",
+    "updatedAt": "2026-12-19T05:15:08.372Z"
   },
   {
     "id": "pub-11",
