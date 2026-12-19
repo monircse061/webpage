@@ -88,17 +88,6 @@
     "createdAt": "2026-12-19T10:02:20.778Z"
   },
   {
-    "id": "b76d23af-0036-4600-b44e-df28487760d2",
-    "institution": "Uttara University",
-    "term": "Fall 2026",
-    "year": "2026",
-    "courseCode": "CSE0613207",
-    "courseTitle": "Java Programming",
-    "details": "",
-    "courseUrl": "",
-    "createdAt": "2026-12-19T10:01:31.883Z"
-  },
-  {
     "id": "teaching-uu-1",
     "institution": "Uttara University",
     "term": "Fall 2025",
