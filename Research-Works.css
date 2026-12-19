@@ -1185,4 +1185,11 @@
          margin-top: 13px;
      }
  }
-.cms-publication-links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:18px 0 4px}.cms-publication-links a{color:#ffa34d;text-decoration:underline}.cms-publication{padding-top:8px;padding-bottom:8px}
+.cms-publication-links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:18px 0 4px}..cms-publication-links a:not(.u-btn) {
+    color: #ffa34d;
+    text-decoration: underline;
+}
+
+.cms-publication-links a.u-btn {
+    text-decoration: none !important;
+}.cms-publication{padding-top:8px;padding-bottom:8px}
