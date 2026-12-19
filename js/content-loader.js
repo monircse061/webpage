@@ -100,11 +100,11 @@
     let root=document.querySelector('#cms-publications-root');if(!root){root=document.createElement('div');root.id='cms-publications-root';heading.after(root);}
     root.innerHTML=sortNewest(items,'legacyRank').map((item,index)=>{
       const links=[];
-      if(item.venueUrl)links.push(link(item.venueUrl,'Journal / conference'));
-      if(item.url)links.push(link(item.url,'Paper / details'));
-      if(item.doi)links.push(link(item.doi.startsWith('http')?item.doi:`https://doi.org/${item.doi}`,'DOI'));
-      if(item.pdfUrl)links.push(link(item.pdfUrl,'PDF'));
-      if(Array.isArray(item.links))item.links.forEach(entry=>links.push(link(entry.url,entry.label||'Link')));
+      if(item.venueUrl)links.push(publicationButton(item.venueUrl,'Journal / conference'));
+      if(item.url)links.push(publicationButton(item.url,'Paper / details'));
+      if(item.doi)links.push(publicationButton(item.doi.startsWith('http')?item.doi:`https://doi.org/${item.doi}`,'DOI'));
+      if(item.pdfUrl)links.push(publicationButton(item.pdfUrl,'PDF'));
+      if(Array.isArray(item.links))item.links.forEach(entry=>links.push(publicationButton(entry.url,entry.label||'Link')));
       const venue=[item.status,item.venue].filter(Boolean).join(' · ');
       return `<section class="u-clearfix u-grey-75 u-section-2 cms-publication"><div class="u-clearfix u-sheet u-sheet-1"><div class="u-clearfix u-expanded-width u-gutter-10 u-layout-wrap u-layout-wrap-1"><div class="u-layout"><div class="u-layout-row"><div class="u-container-style u-grey-75 u-layout-cell u-right-cell u-size-60"><div class="u-border-2 u-border-custom-color-2 u-container-layout u-container-layout-1"><blockquote class="u-align-center u-border-20 u-custom-font u-font-merriweather u-indent-0 u-text u-text-1"><b>${esc(item.year||'')}</b></blockquote><h2 class="u-align-center u-text u-text-palette-5-base u-text-2">${esc(item.title||'Untitled publication')}</h2><p class="u-align-center u-text u-text-3"><b>${esc(item.authors||'')}</b>${venue?`<br>${esc(venue)}`:''}</p>${item.abstract?`<p class="u-align-justify u-small-text u-text u-text-variant u-text-4"><span class="u-text-palette-1-base">Abstract: </span>${esc(item.abstract)}</p>`:''}<div class="cms-publication-links">${links.filter(Boolean).join(' ')}</div></div></div></div></div></div></div></section>`;
     }).join('');
