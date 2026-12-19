@@ -104,18 +104,6 @@
     "createdAt": "2021-03-17T00:00:00Z"
   },
   {
-    "id": "cert-gallery-5",
-    "title": "Datacamp Certificate - Python",
-    "date": "2022-07-24",
-    "displayDate": "July 24, 2022",
-    "category": "Python",
-    "description": "",
-    "imageUrl": "images/python1.PNG",
-    "url": "",
-    "links": [],
-    "createdAt": "2022-07-24T00:00:00Z"
-  },
-  {
     "id": "cert-gallery-6",
     "title": "Professional Web Design and Development Certificate",
     "date": "2019-02-23",
