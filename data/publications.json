@@ -4,17 +4,17 @@
     "title": "Multimodal Semantic Fusion Architecture for Bangla Handwritten Character and Digit Recognition: Dataset Benchmarking and Additional OCR Evaluations",
     "authors": "Md Monir Ahammod Bin Atique, Mohsin Hossain, and Abu Omayer",
     "venue": "Journal of Visual Communication and Image Representation",
-    "venueUrl": "",
-    "year": "",
+    "venueUrl": "https://www.sciencedirect.com/journal/journal-of-visual-communication-and-image-representation",
+    "year": "2026",
     "status": "Under Review",
-    "doi": "https://arxiv.org/pdf/2612.09931",
-    "url": "https://www.sciencedirect.com/journal/journal-of-visual-communication-and-image-representation",
+    "doi": "",
+    "url": "https://arxiv.org/pdf/2612.09931",
     "pdfUrl": "",
     "abstract": "The similarity of letter forms, incomplete strokes and considerable variations in handwriting among young students\nstill make it difficult to recognize isolated Bangla characters and digits. We explore this problem on a 60-class dataset\nof 24,420 handwritten images from primary schools in Bangladesh, and evaluate nine image-based architectures\nalong with a Multimodal Semantic Fusion Network (MSFN). The visual branch uses VGG16 features, while the\nsemantic branch creates class representations with multilingual BERT. We describe the feature projection and two\nfusion formulations considered in the study. In the primary-school dataset, a custom deep convolutional neural network\nachieved a test accuracy of 94.26%. In the MSFN experiment, the test accuracy achieved was 99.61%. We further\nanalyze four Bangla OCR evaluations with 60, 46, 50 and 49 classes and report the test accuracies as 94.92%, 97.44%,\n98.25% and 100.00% respectively. Class-wise results, agreement measures and experimental figures demonstrate\nimportant differences between datasets not captured by accuracy alone. The results allow for detailed benchmark\nreporting and motivate controlled experiments for visual–semantic fusion and generalization to unseen writers.",
     "links": [],
     "legacyRank": "13",
     "createdAt": "2000-01-12T00:00:00Z",
-    "updatedAt": "2026-12-19T04:58:15.317Z"
+    "updatedAt": "2026-12-19T05:08:06.170Z"
   },
   {
     "id": "pub-12",
