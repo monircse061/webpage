@@ -493,3 +493,20 @@
     outline: 3px solid #f59e0b;
     outline-offset: 3px;
 }
+/* Reduce unnecessary gap in Course Certifications section */
+
+.u-section-6 .u-sheet-1 {
+    min-height: 0 !important;
+    height: auto !important;
+}
+
+.u-section-6 .u-group-1 {
+    min-height: 0 !important;
+    height: auto !important;
+    margin-bottom: 15px !important;
+}
+
+.cms-certifications-root {
+    padding-top: 10px !important;
+    padding-bottom: 20px !important;
+}
