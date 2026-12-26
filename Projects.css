@@ -402,9 +402,12 @@
      background-image: none;
  }
 
- .u-section-4 .u-sheet-1 {
-     min-height: 471px;
- }
+.u-section-4 .u-sheet-1 {
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
 
  .u-section-4 .u-text-1 {
      font-size: 1.11111rem;
